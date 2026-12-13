@@ -1,0 +1,53 @@
+{
+  "items": [
+    {
+      "type": "QGraphicsRectItem",
+      "coordonnées": {
+        "x": 50,
+        "y": 380
+      },
+      "dimensions": {
+        "largeur": 80,
+        "hauteur": 40
+      },
+      "couleur": {
+        "r": 46,
+        "g": 160,
+        "b": 67
+      }
+    },
+    {
+      "type": "QGraphicsLineItem",
+      "départ": {
+        "x": 20,
+        "y": 20
+      },
+      "arrivée": {
+        "x": 680,
+        "y": 480
+      },
+      "épaisseur": 4,
+      "couleur": {
+        "r": 128,
+        "g": 0,
+        "b": 128
+      }
+    },
+    {
+      "type": "QGraphicsRectItem",
+      "coordonnées": {
+        "x": 560,
+        "y": 60
+      },
+      "dimensions": {
+        "largeur": 30,
+        "hauteur": 90
+      },
+      "couleur": {
+        "r": 250,
+        "g": 180,
+        "b": 20
+      }
+    }
+  ]
+}
