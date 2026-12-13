@@ -33,6 +33,7 @@ On vous demande d'implémenter un petit éditeur qui va dessiner des QGraphicsIt
 
 
 ## Requis principaux (40 pts)
+- Toutes les images nécessaires sont dans le répertoire ``images``
 - Implémenter une classe ``EditeurScene`` dans le module ``editeur_scene.py``
 - La fenêtre de l'application doit s'appeler ``Examen 2026``
 - La fenêtre doit utiliser l'icône ``graphiques.png``
